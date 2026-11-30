@@ -1,5 +1,5 @@
 {
-  "updated": "23 November 2026 at 16:45 UTC",
+  "updated": "30 November 2026 at 17:41 UTC",
   "note": "Dummy data for testing. Not real.",
   "rows": [
     {
@@ -13,58 +13,58 @@
     {
       "clinic": "Hillcrest Centre",
       "region": "North",
-      "physios": 2,
-      "online_booking": false,
-      "slots_next_7_days": 0,
-      "next_available_days": null
+      "physios": 6,
+      "online_booking": true,
+      "slots_next_7_days": 27,
+      "next_available_days": 5
     },
     {
       "clinic": "Harbour Health",
       "region": "South",
       "physios": 4,
       "online_booking": true,
-      "slots_next_7_days": 7,
-      "next_available_days": 9
+      "slots_next_7_days": 2,
+      "next_available_days": 1
     },
     {
       "clinic": "Parkview Clinic",
       "region": "South",
-      "physios": 5,
-      "online_booking": true,
-      "slots_next_7_days": 26,
-      "next_available_days": 3
+      "physios": 3,
+      "online_booking": false,
+      "slots_next_7_days": 0,
+      "next_available_days": null
     },
     {
       "clinic": "Station Road Practice",
       "region": "Midlands",
-      "physios": 6,
+      "physios": 3,
       "online_booking": true,
-      "slots_next_7_days": 5,
+      "slots_next_7_days": 39,
       "next_available_days": 0
     },
     {
       "clinic": "Millfield Centre",
       "region": "Midlands",
-      "physios": 2,
-      "online_booking": false,
-      "slots_next_7_days": 0,
-      "next_available_days": null
+      "physios": 7,
+      "online_booking": true,
+      "slots_next_7_days": 5,
+      "next_available_days": 4
     },
     {
       "clinic": "Greenway Clinic",
       "region": "East",
-      "physios": 6,
-      "online_booking": false,
-      "slots_next_7_days": 0,
-      "next_available_days": null
+      "physios": 4,
+      "online_booking": true,
+      "slots_next_7_days": 21,
+      "next_available_days": 4
     },
     {
       "clinic": "Bridgewater Practice",
       "region": "East",
-      "physios": 2,
-      "online_booking": false,
-      "slots_next_7_days": 0,
-      "next_available_days": null
+      "physios": 3,
+      "online_booking": true,
+      "slots_next_7_days": 2,
+      "next_available_days": 6
     }
   ]
 }
