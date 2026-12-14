@@ -1,51 +1,51 @@
 {
-  "updated": "07 December 2026 at 17:48 UTC",
+  "updated": "14 December 2026 at 23:48 UTC",
   "note": "Dummy data for testing. Not real.",
   "rows": [
     {
       "clinic": "Riverside Clinic",
       "region": "North",
-      "physios": 5,
+      "physios": 2,
       "online_booking": true,
-      "slots_next_7_days": 17,
-      "next_available_days": 8
+      "slots_next_7_days": 19,
+      "next_available_days": 0
     },
     {
       "clinic": "Hillcrest Centre",
       "region": "North",
-      "physios": 5,
+      "physios": 9,
       "online_booking": true,
-      "slots_next_7_days": 24,
-      "next_available_days": 0
+      "slots_next_7_days": 23,
+      "next_available_days": 2
     },
     {
       "clinic": "Harbour Health",
       "region": "South",
-      "physios": 2,
-      "online_booking": false,
-      "slots_next_7_days": 0,
-      "next_available_days": null
+      "physios": 6,
+      "online_booking": true,
+      "slots_next_7_days": 19,
+      "next_available_days": 6
     },
     {
       "clinic": "Parkview Clinic",
       "region": "South",
-      "physios": 8,
+      "physios": 4,
       "online_booking": true,
-      "slots_next_7_days": 0,
-      "next_available_days": null
+      "slots_next_7_days": 20,
+      "next_available_days": 8
     },
     {
       "clinic": "Station Road Practice",
       "region": "Midlands",
-      "physios": 6,
-      "online_booking": false,
-      "slots_next_7_days": 0,
-      "next_available_days": null
+      "physios": 2,
+      "online_booking": true,
+      "slots_next_7_days": 36,
+      "next_available_days": 2
     },
     {
       "clinic": "Millfield Centre",
       "region": "Midlands",
-      "physios": 6,
+      "physios": 8,
       "online_booking": false,
       "slots_next_7_days": 0,
       "next_available_days": null
@@ -53,18 +53,18 @@
     {
       "clinic": "Greenway Clinic",
       "region": "East",
-      "physios": 5,
+      "physios": 3,
       "online_booking": true,
-      "slots_next_7_days": 39,
+      "slots_next_7_days": 2,
       "next_available_days": 2
     },
     {
       "clinic": "Bridgewater Practice",
       "region": "East",
-      "physios": 6,
-      "online_booking": false,
-      "slots_next_7_days": 0,
-      "next_available_days": null
+      "physios": 9,
+      "online_booking": true,
+      "slots_next_7_days": 6,
+      "next_available_days": 9
     }
   ]
 }
